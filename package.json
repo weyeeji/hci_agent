@@ -1,0 +1,32 @@
+{
+  "name": "chi-agent-personality-study",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bilingual CHI 2027 experimental system for fixed-role human-agent teams with personality specifications.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "api": "node server/index.js",
+    "dev:all": "concurrently \"npm run api\" \"npm run dev\"",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "analyze": "python3 analysis/analyze_experiment.py --db data/experiment.sqlite --out analysis/output"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "concurrently": "^9.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "lucide-react": "^0.562.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "vite": "^7.2.7"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.60.0"
+  }
+}

@@ -1,0 +1,8 @@
+round_id,participant_id,condition,task_id,rater_id,dimension,score,notes
+R-EXAMPLE,P-EXAMPLE,neutral,ai_research_workshop,rater_1,problem_diagnosis,4,
+R-EXAMPLE,P-EXAMPLE,neutral,ai_research_workshop,rater_1,breadth_of_exploration,4,
+R-EXAMPLE,P-EXAMPLE,neutral,ai_research_workshop,rater_1,quality_of_improvements,4,
+R-EXAMPLE,P-EXAMPLE,neutral,ai_research_workshop,rater_1,tradeoff_reasoning,4,
+R-EXAMPLE,P-EXAMPLE,neutral,ai_research_workshop,rater_1,feasibility,4,
+R-EXAMPLE,P-EXAMPLE,neutral,ai_research_workshop,rater_1,coherence,4,
+R-EXAMPLE,P-EXAMPLE,neutral,ai_research_workshop,rater_1,evaluation_plan,4,
